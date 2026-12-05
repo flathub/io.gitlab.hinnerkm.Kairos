@@ -95,8 +95,8 @@
                 {
                     "type" : "git",
                     "url" : "https://gitlab.com/hinnerkm/Kairos",
-                    "tag" : "0.9.1",
-                    "commit" : "f2eceaba9c829819e89407f4841b964f2df3aaea"
+                    "tag" : "0.10.0",
+                    "commit" : "1d0eed2f9a37f67a5a841d4852e7dc8d4f574520"
                 }
             ]
         }
